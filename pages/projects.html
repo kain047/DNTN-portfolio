@@ -1,0 +1,187 @@
+<!-- PROJECTS -->
+<div class="page" id="p-projects">
+  <section class="banner"><div class="in"><h1><span class="l-en">Projects</span><span class="l-vi">Dự án</span></h1>
+    <p class="sub"><span class="l-en">A self-driving car, a competition robot, a farming drone and earlier contests.</span><span class="l-vi">Một xe tự hành, một robot thi đấu, một drone nông nghiệp và các cuộc thi trước đó.</span></p></div></section>
+  <section class="band"><div class="in">
+
+    <article class="proj">
+      <div class="proj-head">
+        <h3><span class="l-en">Autonomous 1/10-scale car, Bosch Future Mobility Challenge</span><span class="l-vi">Xe tự hành tỉ lệ 1/10, Bosch Future Mobility Challenge</span></h3>
+        <span class="year">2025</span>
+      </div>
+      <div class="tags"><span class="chip">ROS</span><span class="chip">Gazebo</span><span class="chip">YOLOv5</span><span class="chip">Jetson Nano</span><span class="chip">Raspberry Pi 5</span></div>
+      <div class="meta">
+        <div><small><span class="l-en">My role</span><span class="l-vi">Vai trò</span></small><span class="l-en">Control programming, YOLO setup</span><span class="l-vi">Lập trình điều khiển, thiết lập YOLO</span></div>
+        <div><small><span class="l-en">Result</span><span class="l-vi">Kết quả</span></small><span class="l-en">Semi-finalist, top 72 teams worldwide</span><span class="l-vi">Vào bán kết, nằm trong 72 đội hàng đầu thế giới</span></div>
+        <div><small><span class="l-en">Team</span><span class="l-vi">Nhóm</span></small><span class="l-en">Five people with one mentor</span><span class="l-vi">Năm người và một người hướng dẫn</span></div>
+      </div>
+      <div class="proj-cols">
+        <ul class="tick">
+          <li class="l-en">Programmed the car's control. Steering comes from lane detection (HSV colour space, region of interest, Canny edges, Hough transform), smoothed with an exponential moving average so the wheel does not jerk.</li>
+          <li class="l-vi">Lập trình điều khiển xe. Góc lái được tính từ nhận diện làn đường (không gian màu HSV, vùng quan tâm, tách cạnh Canny, biến đổi Hough) và làm mượt bằng bộ lọc trung bình trượt mũ để xe không đánh lái giật.</li>
+          <li class="l-en">Set up YOLOv5 to detect traffic signs, pedestrians, vehicles and intersections. The model trained on about 1,500 images we collected and labeled ourselves, and it detected objects correctly about 90% of the time on a real track.</li>
+          <li class="l-vi">Thiết lập YOLOv5 nhận diện biển báo, người đi bộ, xe và giao lộ. Mô hình huấn luyện trên khoảng 1.500 ảnh nhóm tự thu thập và gán nhãn, nhận diện đúng khoảng 90% khi chạy thử trên đường thật.</li>
+          <li class="l-en">Tested the full pipeline in Gazebo simulation before running it on the car.</li>
+          <li class="l-vi">Kiểm thử toàn bộ quy trình trong mô phỏng Gazebo trước khi chạy trên xe thật.</li>
+        </ul>
+        <figure>
+          <img src="assets/bfmc-car.jpg" alt="The 1/10-scale car with a camera mast, running on a tiled floor" width="480" height="480">
+          <figcaption><span class="l-en">The car we entered in the 2025 challenge.</span><span class="l-vi">Chiếc xe nhóm mang đi thi năm 2025.</span></figcaption>
+        </figure>
+      </div>
+
+      <div class="diagram">
+        <h4><span class="l-en">How the car decides</span><span class="l-vi">Cách xe ra quyết định</span></h4>
+        <div class="scroll">
+          <svg viewBox="0 0 800 260" role="img" aria-labelledby="dg-t">
+            <title id="dg-t">System diagram of the car</title>
+            <defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path class="d-tip" d="M0 0L10 5L0 10z"/></marker></defs>
+            <rect class="d-box" x="2" y="10" width="248" height="64" rx="8"/>
+            <text class="d-t" x="16" y="34">Raspberry Pi 5 + Pi Camera V2</text>
+            <text class="d-s l-en" x="16" y="51">YOLOv5: signs, vehicles,</text><text class="d-s l-en" x="16" y="65">pedestrians, intersections</text>
+            <text class="d-s l-vi" x="16" y="51">YOLOv5: biển báo, xe,</text><text class="d-s l-vi" x="16" y="65">người đi bộ, giao lộ</text>
+
+            <rect class="d-box" x="2" y="98" width="248" height="64" rx="8"/>
+            <text class="d-t" x="16" y="122">Webcam</text>
+            <text class="d-s l-en" x="16" y="139">Lane detection: HSV,</text><text class="d-s l-en" x="16" y="153">Canny, Hough transform</text>
+            <text class="d-s l-vi" x="16" y="139">Nhận diện làn: HSV,</text><text class="d-s l-vi" x="16" y="153">Canny, biến đổi Hough</text>
+
+            <rect class="d-box" x="2" y="186" width="248" height="64" rx="8"/>
+            <text class="d-t" x="16" y="210">HC-SR04 + IMU</text>
+            <text class="d-s l-en" x="16" y="227">Sudden obstacles, free parking</text><text class="d-s l-en" x="16" y="241">spot, motion</text>
+            <text class="d-s l-vi" x="16" y="227">Vật cản bất ngờ, chỗ đỗ</text><text class="d-s l-vi" x="16" y="241">trống, chuyển động</text>
+
+            <rect class="d-core" x="340" y="40" width="170" height="180" rx="8"/>
+            <text class="d-t" x="356" y="118">Jetson Nano</text>
+            <text class="d-s l-en" x="356" y="138">ROS: decisions and</text><text class="d-s l-en" x="356" y="153">steering angle</text>
+            <text class="d-s l-vi" x="356" y="138">ROS: ra quyết định</text><text class="d-s l-vi" x="356" y="153">và góc lái</text>
+
+            <rect class="d-box" x="590" y="60" width="208" height="90" rx="8"/>
+            <text class="d-t" x="604" y="96">Nucleo</text>
+            <text class="d-s l-en" x="604" y="116">Motor and servo control</text>
+            <text class="d-s l-vi" x="604" y="116">Điều khiển động cơ và servo</text>
+            <rect class="d-box" x="590" y="182" width="208" height="46" rx="8"/>
+            <text class="d-t" x="604" y="210"><tspan class="l-en">Motor, servo</tspan><tspan class="l-vi">Động cơ, servo</tspan></text>
+
+            <path class="d-line" d="M250 42 H295 V100 H336" marker-end="url(#tip)"/>
+            <text class="d-lab" x="258" y="36">UART</text>
+            <path class="d-line" d="M250 130 H336" marker-end="url(#tip)"/>
+            <path class="d-line" d="M250 218 H295 V160 H336" marker-end="url(#tip)"/>
+            <path class="d-line" d="M510 105 H586" marker-end="url(#tip)"/>
+            <text class="d-lab" x="528" y="97">Serial</text>
+            <path class="d-line" d="M694 150 V178" marker-end="url(#tip)"/>
+          </svg>
+        </div>
+        <p class="sr l-en">Camera, webcam and distance sensor data go into the Jetson Nano, which sends commands over a serial link to a Nucleo board that drives the motor and servo.</p>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div class="proj-head">
+        <h3>Robocon 2026, LH-FOF (Fist of Fury)</h3>
+        <span class="year">2026</span>
+      </div>
+      <div class="tags"><span class="chip">USART</span><span class="chip"><span class="l-en">Touchscreen</span><span class="l-vi">Màn hình cảm ứng</span></span></div>
+      <div class="meta">
+        <div><small><span class="l-en">Result</span><span class="l-vi">Kết quả</span></small><span class="l-en">Vietnam champion. 2nd runner-up at ABU Robocon 2026, Hong Kong.</span><span class="l-vi">Vô địch Việt Nam. Á quân thứ hai (2nd runner-up) tại ABU Robocon 2026, Hồng Kông.</span></div>
+        <div><small><span class="l-en">My role</span><span class="l-vi">Vai trò</span></small><span class="l-en">Communication code, touchscreen interface, team logistics</span><span class="l-vi">Code giao tiếp, màn hình cảm ứng, hậu cần cho đội</span></div>
+      </div>
+      <ul class="tick">
+        <li class="l-en">Wrote the basic motion code, the communication and signal passing between the robot's devices, and the movement of robot R1 to designated positions.</li>
+        <li class="l-vi">Viết code di chuyển cơ bản, giao tiếp và truyền tín hiệu giữa các thiết bị trên robot, và di chuyển robot R1 đến vị trí chỉ định.</li>
+        <li class="l-en">Designed and programmed the robot's touchscreen interface, which talks to the controller over USART.</li>
+        <li class="l-vi">Thiết kế và lập trình màn hình cảm ứng của robot, giao tiếp với bộ điều khiển qua USART.</li>
+        <li class="l-en">At ABU Robocon, improved the communication protocol and looked after the team's logistics.</li>
+        <li class="l-vi">Tại ABU Robocon, cải tiến giao thức truyền thông và phụ trách hậu cần cho đội.</li>
+      </ul>
+    </article>
+
+    <article class="proj" id="epics6">
+      <div class="proj-head">
+        <h3><span class="l-en">EPICS6, Farmer-Support: a drone that sprays grapefruit trees</span><span class="l-vi">EPICS6, Farmer-Support: drone phun thuốc cho cây bưởi</span></h3>
+        <span class="year"><span class="l-en">Year 2</span><span class="l-vi">Năm hai</span></span>
+      </div>
+      <div class="tags"><span class="chip"><span class="l-en">Drone</span><span class="l-vi">Drone</span></span><span class="chip">UWB</span><span class="chip"><span class="l-en">Deep learning</span><span class="l-vi">Học sâu</span></span></div>
+      <div class="meta">
+        <div><small><span class="l-en">Result</span><span class="l-vi">Kết quả</span></small><span class="l-en">One of the 6 best products. Reached the final round.</span><span class="l-vi">Một trong 6 sản phẩm tốt nhất. Vào vòng chung kết.</span></div>
+        <div><small><span class="l-en">My role</span><span class="l-vi">Vai trò</span></small><span class="l-en">Coder and presenter</span><span class="l-vi">Lập trình và thuyết trình</span></div>
+        <div><small><span class="l-en">Team</span><span class="l-vi">Nhóm</span></small>LHU Team 2</div>
+      </div>
+      <div class="proj-cols">
+        <ul class="tick">
+          <li class="l-en">The problem: Dong Nai has the largest grapefruit-growing area in Vietnam, over 10,300 hectares. Spraying pesticide by hand harms farmers' health, and drone spraying today is expensive and not matched to each tree.</li>
+          <li class="l-vi">Vấn đề: Đồng Nai có diện tích trồng bưởi lớn nhất cả nước, hơn 10.300 ha. Phun thuốc bằng tay ảnh hưởng đến sức khỏe nông dân, còn phun bằng drone hiện nay tốn kém và chưa phù hợp với từng cây.</li>
+          <li class="l-en">The solution: a modular drone with three parts. A new positioning method that uses ultra-wideband anchors, a model that classifies trees, and a model that classifies diseases so each tree gets the right amount of pesticide.</li>
+          <li class="l-vi">Giải pháp: drone dạng module gồm ba phần. Phương pháp định vị mới dùng các trạm neo băng thông siêu rộng, mô hình phân loại cây và mô hình phân loại bệnh để mỗi cây được phun đúng lượng thuốc.</li>
+          <li class="l-en">We surveyed landowners, hired sprayers and spraying businesses, and wrote a business model for the product.</li>
+          <li class="l-vi">Nhóm khảo sát chủ vườn, người phun thuốc thuê và người kinh doanh dịch vụ phun thuốc, đồng thời xây dựng mô hình kinh doanh cho sản phẩm.</li>
+          <li class="l-en">I was the team's coder and its presenter.</li>
+          <li class="l-vi">Tôi là người lập trình và người thuyết trình của nhóm.</li>
+        </ul>
+        <div class="figs">
+          <figure>
+            <img src="assets/epics-slide-07.jpg" alt="Slide showing the drone and its three solution parts: positioning, tree classification and disease classification" width="950" height="534" loading="lazy">
+            <figcaption><span class="l-en">The three parts of the solution.</span><span class="l-vi">Ba phần của giải pháp.</span></figcaption>
+          </figure>
+          <figure>
+            <img src="assets/epics-slide-10.jpg" alt="Slide showing anchor-based positioning and a mapped test field with detected trees" width="950" height="534" loading="lazy">
+            <figcaption><span class="l-en">Anchor-based positioning, and the test field with detected trees.</span><span class="l-vi">Định vị bằng trạm neo, và bãi thử nghiệm với các cây được nhận diện.</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </article>
+
+    <article class="proj" id="epics5">
+      <div class="proj-head">
+        <h3>EPICS5</h3>
+        <span class="year"><span class="l-en">Freshman year</span><span class="l-vi">Năm nhất</span></span>
+      </div>
+      <div class="meta">
+        <div><small><span class="l-en">Result</span><span class="l-vi">Kết quả</span></small><span class="l-en">Reached the final round</span><span class="l-vi">Vào vòng chung kết</span></div>
+        <div><small><span class="l-en">My role</span><span class="l-vi">Vai trò</span></small><span class="l-en">Supporting member</span><span class="l-vi">Thành viên hỗ trợ</span></div>
+      </div>
+      <div class="proj-cols">
+        <ul class="tick">
+          <li class="l-en">EPICS5 is a competition where students build products that answer real community needs. I joined in my first year as a supporting member of team Seven Stars.</li>
+          <li class="l-vi">EPICS5 là cuộc thi để sinh viên tạo ra sản phẩm đáp ứng nhu cầu thực tế của cộng đồng. Tôi tham gia từ năm nhất, là thành viên hỗ trợ của nhóm Seven Stars.</li>
+          <li class="l-en">Our product was a smart water bottle base that reminds people to drink, reports the water level and heats the water, for about 500,000 VND. In a survey of 54 people, 57.4% said they would use it.</li>
+          <li class="l-vi">Sản phẩm là đế bình nước thông minh: nhắc uống nước, báo mực nước và đun nóng, giá khoảng 500.000 đồng. Khảo sát 54 người cho thấy 57,4% sẽ dùng.</li>
+          <li class="l-en">At the exhibition I presented to the judges one by one, which let me test our product against other teams and practise English. We did not go further, but I will not forget it.</li>
+          <li class="l-vi">Tại triển lãm, tôi giới thiệu sản phẩm đến từng giám khảo, qua đó cọ xát với các đội khác và rèn tiếng Anh. Nhóm không đi sâu hơn, nhưng đây là trải nghiệm khó quên.</li>
+        </ul>
+        <div class="figs">
+          <figure>
+            <img src="assets/epics5-demo.jpg" alt="Explaining the product to a visitor at the EPICS exhibition booth, with a laptop and a small device on the table" width="750" height="1000" loading="lazy" style="max-height:520px;object-fit:cover;object-position:50% 40%">
+            <figcaption><span class="l-en">Demonstrating the product to a visitor at the EPICS exhibition.</span><span class="l-vi">Giới thiệu sản phẩm cho khách tham quan tại triển lãm EPICS.</span></figcaption>
+          </figure>
+          <figure>
+            <img src="assets/epics5-compare.jpg" alt="Slide comparing two smart water bottles with the team's smart water bottle base" width="1000" height="548" loading="lazy">
+            <figcaption><span class="l-en">Our product against two smart bottles on the market.</span><span class="l-vi">Sản phẩm của nhóm so với hai bình nước thông minh trên thị trường.</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </article>
+
+    <article class="proj" id="cabinet">
+      <div class="proj-head">
+        <h3><span class="l-en">Electrical cabinet installation contest</span><span class="l-vi">Cuộc thi lắp đặt tủ điện</span></h3>
+        <span class="year"><span class="l-en">Freshman year</span><span class="l-vi">Năm nhất</span></span>
+      </div>
+      <div class="meta">
+        <div><small><span class="l-en">Result</span><span class="l-vi">Kết quả</span></small><span class="l-en">2nd place</span><span class="l-vi">Giải nhì</span></div>
+        <div><small><span class="l-en">Team</span><span class="l-vi">Nhóm</span></small><span class="l-en">Four students</span><span class="l-vi">Bốn sinh viên</span></div>
+      </div>
+      <div class="proj-cols">
+        <ul class="tick">
+          <li class="l-en">One of the first contests I entered at Lac Hong University. It gave me the basics of wiring and practical skills at the start of my engineering studies.</li>
+          <li class="l-vi">Một trong những cuộc thi đầu tiên tôi tham gia tại Đại học Lạc Hồng. Cuộc thi cho tôi kiến thức nền tảng về đấu dây và kỹ năng thực hành khi mới bắt đầu học kỹ thuật.</li>
+        </ul>
+        <figure>
+          <img src="assets/cabinet-team.jpg" alt="Four students beside the finished electrical cabinet" width="464" height="356" loading="lazy">
+          <figcaption><span class="l-en">The team with the finished cabinet.</span><span class="l-vi">Nhóm bên tủ điện đã hoàn thành.</span></figcaption>
+        </figure>
+      </div>
+    </article>
+
+  </div></section>
+</div>

@@ -1,0 +1,37 @@
+/* Base: colour tokens (light and dark), reset, language switch */
+:root{
+  --bg:#FFFFFF;          /* page */
+  --band:#F8F9FA;        /* alternate band */
+  --card:#FFFFFF;        /* cards and diagram boxes */
+  --ink:#202124;         /* text */
+  --muted:#5F6368;       /* secondary text */
+  --blue:#1A73E8;        /* links, filled buttons, active nav */
+  --blue-ink:#FFFFFF;    /* text on blue */
+  --line:#DADCE0;        /* borders */
+  --hero:#1967D2;        /* banner */
+  --hero-ink:#FFFFFF;
+  --chip:#E8F0FE;        /* tinted chip */
+  --chip-ink:#174EA6;
+  --font:'Roboto',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#202124;--band:#292A2D;--card:#2D2E31;--ink:#E8EAED;--muted:#9AA0A6;--blue:#8AB4F8;--blue-ink:#202124;
+  --line:#3C4043;--hero:#1B3A6B;--hero-ink:#F1F3F4;--chip:#2B3A55;--chip-ink:#C2D7FA;color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#202124;--band:#292A2D;--card:#2D2E31;--ink:#E8EAED;--muted:#9AA0A6;--blue:#8AB4F8;--blue-ink:#202124;
+  --line:#3C4043;--hero:#1B3A6B;--hero-ink:#F1F3F4;--chip:#2B3A55;--chip-ink:#C2D7FA;color-scheme:dark}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.6}
+.in{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+a{color:var(--blue)}
+b{font-weight:500}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+h1,h2,h3,h4{font-weight:400;margin:0;text-wrap:balance}
+
+/* language switch: both languages are in the page, one is hidden */
+html:not([lang="vi"]) .l-vi{display:none}
+html[lang="vi"] .l-en{display:none}
+
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

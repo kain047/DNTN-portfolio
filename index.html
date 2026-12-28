@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Trung Nguyen Portfolio</title>
+<meta name="description" content="Bilingual portfolio of Dang Nguyen Trung Nguyen, control and automation engineer working on robotics and computer vision.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+<header class="top">
+  <div class="in">
+    <a class="site" href="#home">Trung Nguyen</a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav">
+      <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </button>
+    <nav id="nav" aria-label="Pages">
+      <a class="pg" href="#home"><span class="l-en">Home</span><span class="l-vi">Trang chủ</span></a>
+      <a class="pg" href="#projects"><span class="l-en">Projects</span><span class="l-vi">Dự án</span></a>
+      <a class="pg" href="#rb2026">RB2026</a>
+      <a class="pg" href="#publication"><span class="l-en">Publication</span><span class="l-vi">Công bố</span></a>
+      <a class="pg" href="#experience"><span class="l-en">Experience</span><span class="l-vi">Kinh nghiệm</span></a>
+      <a class="pg" href="#skills"><span class="l-en">Skills</span><span class="l-vi">Kỹ năng</span></a>
+      <a class="pg" href="#certificates"><span class="l-en">Certificates</span><span class="l-vi">Bằng cấp</span></a>
+      <div class="seg" role="group" aria-label="Language">
+        <button type="button" id="b-en" aria-pressed="true">EN</button>
+        <button type="button" id="b-vi" aria-pressed="false">VI</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- HOME -->
+<div class="page" id="p-home">
+  <section class="banner home-banner">
+    <div class="in">
+      <div>
+        <h1>Dang Nguyen Trung Nguyen</h1>
+        <p class="sub"><span class="l-en">Control and automation engineer working on robotics and computer vision.</span><span class="l-vi">Kỹ sư điều khiển và tự động hóa, làm về robot và thị giác máy tính.</span></p>
+        <div class="btns">
+          <a class="btn fill" href="#projects"><span class="l-en">See projects</span><span class="l-vi">Xem dự án</span></a>
+          <a class="btn line" href="cv/CV_DangNguyenTrungNguyen_EN.pdf" target="_blank" rel="noopener"><span class="l-en">CV (English, PDF)</span><span class="l-vi">CV tiếng Anh (PDF)</span></a>
+          <a class="btn line" href="cv/CV_DangNguyenTrungNguyen_VI.pdf" target="_blank" rel="noopener"><span class="l-en">CV (Vietnamese, PDF)</span><span class="l-vi">CV tiếng Việt (PDF)</span></a>
+          <a class="btn line" href="#contact"><span class="l-en">Contact</span><span class="l-vi">Liên hệ</span></a>
+        </div>
+      </div>
+      <img class="portrait" src="assets/portrait.jpg" alt="Portrait of Dang Nguyen Trung Nguyen" width="360" height="450">
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="in two">
+      <div>
+        <h2><span class="l-en">About me</span><span class="l-vi">Về tôi</span></h2>
+        <p class="lead l-en">I am Dang Nguyen Trung Nguyen, an engineer in control and automation engineering technology, a graduate of Lac Hong University (July 2026). My strengths are control programming and communication between devices. I am also passionate about robotics, image processing and AI.</p>
+        <p class="lead l-vi">Tôi là Đặng Nguyễn Trung Nguyên, kỹ sư ngành công nghệ kỹ thuật điều khiển và tự động hóa, tốt nghiệp Đại học Lạc Hồng tháng 7/2026. Sở trường của tôi là lập trình điều khiển và giao tiếp giữa các thiết bị. Ngoài ra, tôi có niềm đam mê với robot, xử lý ảnh và AI.</p>
+      </div>
+      <div class="facts">
+        <div><small><span class="l-en">Degree</span><span class="l-vi">Bằng cấp</span></small><span class="l-en">Engineer, Automation and Control Engineering Technology, Lac Hong University</span><span class="l-vi">Kỹ sư, Công nghệ kỹ thuật điều khiển và tự động hóa, Đại học Lạc Hồng</span></div>
+        <div><small><span class="l-en">Result</span><span class="l-vi">Kết quả</span></small><span class="l-en">Very Good, GPA 8.17/10, AUN-QA accredited program</span><span class="l-vi">Loại Giỏi, GPA 8,17/10, chương trình đạt chuẩn AUN-QA</span></div>
+        <div><small><span class="l-en">English</span><span class="l-vi">Tiếng Anh</span></small>IELTS Academic 6.0 overall (B2)</div>
+        <div><small><span class="l-en">Location</span><span class="l-vi">Nơi ở</span></small><span class="l-en">Dong Nai, Vietnam</span><span class="l-vi">Đồng Nai, Việt Nam</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt">
+    <div class="in">
+      <h2><span class="l-en">Highlights</span><span class="l-vi">Nổi bật</span></h2>
+      <p class="intro"><span class="l-en">Four things I am proud of. Each is explained on its own page.</span><span class="l-vi">Bốn điều tôi tự hào. Mỗi điều được giải thích kỹ hơn ở trang riêng.</span></p>
+      <div class="cards">
+        <article class="card">
+          <span class="chip"><span class="l-en">2026</span><span class="l-vi">2026</span></span>
+          <h3><span class="l-en">Vietnam Robocon champion</span><span class="l-vi">Vô địch Robocon Việt Nam</span></h3>
+          <p><span class="l-en">2nd runner-up at ABU Robocon 2026 in Hong Kong with team LH-FOF. I wrote the communication code and the touchscreen interface.</span><span class="l-vi">Á quân thứ hai (2nd runner-up) tại ABU Robocon 2026 ở Hồng Kông cùng đội LH-FOF. Tôi viết code giao tiếp và màn hình cảm ứng cho robot.</span></p>
+          <a class="more" href="#rb2026"><span class="l-en">Read more</span><span class="l-vi">Xem thêm</span></a>
+        </article>
+        <article class="card">
+          <span class="chip">2025</span>
+          <h3><span class="l-en">Self-driving car, top 72 worldwide</span><span class="l-vi">Xe tự hành, top 72 thế giới</span></h3>
+          <p><span class="l-en">A 1/10-scale car for the Bosch Future Mobility Challenge. I programmed its control and set up YOLOv5 to read signs, vehicles and pedestrians.</span><span class="l-vi">Xe tỉ lệ 1/10 cho Bosch Future Mobility Challenge. Tôi lập trình điều khiển và thiết lập YOLOv5 để nhận diện biển báo, xe và người đi bộ.</span></p>
+          <a class="more" href="#projects"><span class="l-en">Read more</span><span class="l-vi">Xem thêm</span></a>
+        </article>
+        <article class="card">
+          <span class="chip"><span class="l-en">Year 2</span><span class="l-vi">Năm hai</span></span>
+          <h3><span class="l-en">EPICS 6, one of the six best products</span><span class="l-vi">EPICS 6, một trong sáu sản phẩm tốt nhất</span></h3>
+          <p><span class="l-en">Farmer-Support, a drone that sprays grapefruit trees. I was the team's coder and presenter, after joining EPICS 5 in my first year.</span><span class="l-vi">Farmer-Support, drone phun thuốc cho cây bưởi. Tôi là người lập trình và thuyết trình của nhóm, sau khi tham gia EPICS 5 từ năm nhất.</span></p>
+          <a class="more" href="#projects"><span class="l-en">Read more</span><span class="l-vi">Xem thêm</span></a>
+        </article>
+        <article class="card">
+          <span class="chip">2025</span>
+          <h3><span class="l-en">Published paper</span><span class="l-vi">Bài báo khoa học</span></h3>
+          <p><span class="l-en">Co-authored a paper on image processing and deep learning for self-driving cars in the Lac Hong University Journal of Science.</span><span class="l-vi">Đồng tác giả bài báo về xử lý ảnh và học sâu cho xe tự lái trên Tạp chí Khoa học Lạc Hồng.</span></p>
+          <a class="more" href="#publication"><span class="l-en">Read more</span><span class="l-vi">Xem thêm</span></a>
+        </article>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- PROJECTS -->
+<div class="page" id="p-projects">
+  <section class="banner"><div class="in"><h1><span class="l-en">Projects</span><span class="l-vi">Dự án</span></h1>
+    <p class="sub"><span class="l-en">A self-driving car, a competition robot, a farming drone and earlier contests.</span><span class="l-vi">Một xe tự hành, một robot thi đấu, một drone nông nghiệp và các cuộc thi trước đó.</span></p></div></section>
+  <section class="band"><div class="in">
+
+    <article class="proj">
+      <div class="proj-head">
+        <h3><span class="l-en">Autonomous 1/10-scale car, Bosch Future Mobility Challenge</span><span class="l-vi">Xe tự hành tỉ lệ 1/10, Bosch Future Mobility Challenge</span></h3>
+        <span class="year">2025</span>
+      </div>
+      <div class="tags"><span class="chip">ROS</span><span class="chip">Gazebo</span><span class="chip">YOLOv5</span><span class="chip">Jetson Nano</span><span class="chip">Raspberry Pi 5</span></div>
+      <div class="meta">
+        <div><small><span class="l-en">My role</span><span class="l-vi">Vai trò</span></small><span class="l-en">Control programming, YOLO setup</span><span class="l-vi">Lập trình điều khiển, thiết lập YOLO</span></div>
+        <div><small><span class="l-en">Result</span><span class="l-vi">Kết quả</span></small><span class="l-en">Semi-finalist, top 72 teams worldwide</span><span class="l-vi">Vào bán kết, nằm trong 72 đội hàng đầu thế giới</span></div>
+        <div><small><span class="l-en">Team</span><span class="l-vi">Nhóm</span></small><span class="l-en">Five people with one mentor</span><span class="l-vi">Năm người và một người hướng dẫn</span></div>
+      </div>
+      <div class="proj-cols">
+        <ul class="tick">
+          <li class="l-en">Programmed the car's control. Steering comes from lane detection (HSV colour space, region of interest, Canny edges, Hough transform), smoothed with an exponential moving average so the wheel does not jerk.</li>
+          <li class="l-vi">Lập trình điều khiển xe. Góc lái được tính từ nhận diện làn đường (không gian màu HSV, vùng quan tâm, tách cạnh Canny, biến đổi Hough) và làm mượt bằng bộ lọc trung bình trượt mũ để xe không đánh lái giật.</li>
+          <li class="l-en">Set up YOLOv5 to detect traffic signs, pedestrians, vehicles and intersections. The model trained on about 1,500 images we collected and labeled ourselves, and it detected objects correctly about 90% of the time on a real track.</li>
+          <li class="l-vi">Thiết lập YOLOv5 nhận diện biển báo, người đi bộ, xe và giao lộ. Mô hình huấn luyện trên khoảng 1.500 ảnh nhóm tự thu thập và gán nhãn, nhận diện đúng khoảng 90% khi chạy thử trên đường thật.</li>
+          <li class="l-en">Tested the full pipeline in Gazebo simulation before running it on the car.</li>
+          <li class="l-vi">Kiểm thử toàn bộ quy trình trong mô phỏng Gazebo trước khi chạy trên xe thật.</li>
+        </ul>
+        <figure>
+          <img src="assets/bfmc-car.jpg" alt="The 1/10-scale car with a camera mast, running on a tiled floor" width="480" height="480">
+          <figcaption><span class="l-en">The car we entered in the 2025 challenge.</span><span class="l-vi">Chiếc xe nhóm mang đi thi năm 2025.</span></figcaption>
+        </figure>
+      </div>
+
+      <div class="diagram">
+        <h4><span class="l-en">How the car decides</span><span class="l-vi">Cách xe ra quyết định</span></h4>
+        <div class="scroll">
+          <svg viewBox="0 0 800 260" role="img" aria-labelledby="dg-t">
+            <title id="dg-t">System diagram of the car</title>
+            <defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path class="d-tip" d="M0 0L10 5L0 10z"/></marker></defs>
+            <rect class="d-box" x="2" y="10" width="248" height="64" rx="8"/>
+            <text class="d-t" x="16" y="34">Raspberry Pi 5 + Pi Camera V2</text>
+            <text class="d-s l-en" x="16" y="51">YOLOv5: signs, vehicles,</text><text class="d-s l-en" x="16" y="65">pedestrians, intersections</text>
+            <text class="d-s l-vi" x="16" y="51">YOLOv5: biển báo, xe,</text><text class="d-s l-vi" x="16" y="65">người đi bộ, giao lộ</text>
+
+            <rect class="d-box" x="2" y="98" width="248" height="64" rx="8"/>
+            <text class="d-t" x="16" y="122">Webcam</text>
+            <text class="d-s l-en" x="16" y="139">Lane detection: HSV,</text><text class="d-s l-en" x="16" y="153">Canny, Hough transform</text>
+            <text class="d-s l-vi" x="16" y="139">Nhận diện làn: HSV,</text><text class="d-s l-vi" x="16" y="153">Canny, biến đổi Hough</text>
+
+            <rect class="d-box" x="2" y="186" width="248" height="64" rx="8"/>
+            <text class="d-t" x="16" y="210">HC-SR04 + IMU</text>
+            <text class="d-s l-en" x="16" y="227">Sudden obstacles, free parking</text><text class="d-s l-en" x="16" y="241">spot, motion</text>
+            <text class="d-s l-vi" x="16" y="227">Vật cản bất ngờ, chỗ đỗ</text><text class="d-s l-vi" x="16" y="241">trống, chuyển động</text>
+
+            <rect class="d-core" x="340" y="40" width="170" height="180" rx="8"/>
+            <text class="d-t" x="356" y="118">Jetson Nano</text>
+            <text class="d-s l-en" x="356" y="138">ROS: decisions and</text><text class="d-s l-en" x="356" y="153">steering angle</text>
+            <text class="d-s l-vi" x="356" y="138">ROS: ra quyết định</text><text class="d-s l-vi" x="356" y="153">và góc lái</text>
+
+            <rect class="d-box" x="590" y="60" width="208" height="90" rx="8"/>
+            <text class="d-t" x="604" y="96">Nucleo</text>
+            <text class="d-s l-en" x="604" y="116">Motor and servo control</text>
+            <text class="d-s l-vi" x="604" y="116">Điều khiển động cơ và servo</text>
+            <rect class="d-box" x="590" y="182" width="208" height="46" rx="8"/>
+            <text class="d-t" x="604" y="210"><tspan class="l-en">Motor, servo</tspan><tspan class="l-vi">Động cơ, servo</tspan></text>
+
+            <path class="d-line" d="M250 42 H295 V100 H336" marker-end="url(#tip)"/>
+            <text class="d-lab" x="258" y="36">UART</text>
+            <path class="d-line" d="M250 130 H336" marker-end="url(#tip)"/>
+            <path class="d-line" d="M250 218 H295 V160 H336" marker-end="url(#tip)"/>
+            <path class="d-line" d="M510 105 H586" marker-end="url(#tip)"/>
+            <text class="d-lab" x="528" y="97">Serial</text>
+            <path class="d-line" d="M694 150 V178" marker-end="url(#tip)"/>
+          </svg>
+        </div>
+        <p class="sr l-en">Camera, webcam and distance sensor data go into the Jetson Nano, which sends commands over a serial link to a Nucleo board that drives the motor and servo.</p>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div class="proj-head">
+        <h3>Robocon 2026, LH-FOF (Fist of Fury)</h3>
+        <span class="year">2026</span>
+      </div>
+      <div class="tags"><span class="chip">USART</span><span class="chip"><span class="l-en">Touchscreen</span><span class="l-vi">Màn hình cảm ứng</span></span></div>
+      <div class="meta">
+        <div><small><span class="l-en">Result</span><span class="l-vi">Kết quả</span></small><span class="l-en">Vietnam champion. 2nd runner-up at ABU Robocon 2026, Hong Kong.</span><span class="l-vi">Vô địch Việt Nam. Á quân thứ hai (2nd runner-up) tại ABU Robocon 2026, Hồng Kông.</span></div>
+        <div><small><span class="l-en">My role</span><span class="l-vi">Vai trò</span></small><span class="l-en">Communication code, touchscreen interface, team logistics</span><span class="l-vi">Code giao tiếp, màn hình cảm ứng, hậu cần cho đội</span></div>
+      </div>
+      <ul class="tick">
+        <li class="l-en">Wrote the basic motion code, the communication and signal passing between the robot's devices, and the movement of robot R1 to designated positions.</li>
+        <li class="l-vi">Viết code di chuyển cơ bản, giao tiếp và truyền tín hiệu giữa các thiết bị trên robot, và di chuyển robot R1 đến vị trí chỉ định.</li>
+        <li class="l-en">Designed and programmed the robot's touchscreen interface, which talks to the controller over USART.</li>
+        <li class="l-vi">Thiết kế và lập trình màn hình cảm ứng của robot, giao tiếp với bộ điều khiển qua USART.</li>
+        <li class="l-en">At ABU Robocon, improved the communication protocol and looked after the team's logistics.</li>
+        <li class="l-vi">Tại ABU Robocon, cải tiến giao thức truyền thông và phụ trách hậu cần cho đội.</li>
+      </ul>
+    </article>
+
+    <article class="proj" id="epics6">
+      <div class="proj-head">
+        <h3><span class="l-en">EPICS6, Farmer-Support: a drone that sprays grapefruit trees</span><span class="l-vi">EPICS6, Farmer-Support: drone phun thuốc cho cây bưởi</span></h3>
+        <span class="year"><span class="l-en">Year 2</span><span class="l-vi">Năm hai</span></span>
+      </div>
+      <div class="tags"><span class="chip"><span class="l-en">Drone</span><span class="l-vi">Drone</span></span><span class="chip">UWB</span><span class="chip"><span class="l-en">Deep learning</span><span class="l-vi">Học sâu</span></span></div>
+      <div class="meta">
+        <div><small><span class="l-en">Result</span><span class="l-vi">Kết quả</span></small><span class="l-en">One of the 6 best products. Reached the final round.</span><span class="l-vi">Một trong 6 sản phẩm tốt nhất. Vào vòng chung kết.</span></div>
+        <div><small><span class="l-en">My role</span><span class="l-vi">Vai trò</span></small><span class="l-en">Coder and presenter</span><span class="l-vi">Lập trình và thuyết trình</span></div>
+        <div><small><span class="l-en">Team</span><span class="l-vi">Nhóm</span></small>LHU Team 2</div>
+      </div>
+      <div class="proj-cols">
+        <ul class="tick">
+          <li class="l-en">The problem: Dong Nai has the largest grapefruit-growing area in Vietnam, over 10,300 hectares. Spraying pesticide by hand harms farmers' health, and drone spraying today is expensive and not matched to each tree.</li>
+          <li class="l-vi">Vấn đề: Đồng Nai có diện tích trồng bưởi lớn nhất cả nước, hơn 10.300 ha. Phun thuốc bằng tay ảnh hưởng đến sức khỏe nông dân, còn phun bằng drone hiện nay tốn kém và chưa phù hợp với từng cây.</li>
+          <li class="l-en">The solution: a modular drone with three parts. A new positioning method that uses ultra-wideband anchors, a model that classifies trees, and a model that classifies diseases so each tree gets the right amount of pesticide.</li>
+          <li class="l-vi">Giải pháp: drone dạng module gồm ba phần. Phương pháp định vị mới dùng các trạm neo băng thông siêu rộng, mô hình phân loại cây và mô hình phân loại bệnh để mỗi cây được phun đúng lượng thuốc.</li>
+          <li class="l-en">We surveyed landowners, hired sprayers and spraying businesses, and wrote a business model for the product.</li>
+          <li class="l-vi">Nhóm khảo sát chủ vườn, người phun thuốc thuê và người kinh doanh dịch vụ phun thuốc, đồng thời xây dựng mô hình kinh doanh cho sản phẩm.</li>
+          <li class="l-en">I was the team's coder and its presenter.</li>
+          <li class="l-vi">Tôi là người lập trình và người thuyết trình của nhóm.</li>
+        </ul>
+        <div class="figs">
+          <figure>
+            <img src="assets/epics-slide-07.jpg" alt="Slide showing the drone and its three solution parts: positioning, tree classification and disease classification" width="950" height="534" loading="lazy">
+            <figcaption><span class="l-en">The three parts of the solution.</span><span class="l-vi">Ba phần của giải pháp.</span></figcaption>
+          </figure>
+          <figure>
+            <img src="assets/epics-slide-10.jpg" alt="Slide showing anchor-based positioning and a mapped test field with detected trees" width="950" height="534" loading="lazy">
+            <figcaption><span class="l-en">Anchor-based positioning, and the test field with detected trees.</span><span class="l-vi">Định vị bằng trạm neo, và bãi thử nghiệm với các cây được nhận diện.</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </article>
+
+    <article class="proj" id="epics5">
+      <div class="proj-head">
+        <h3>EPICS5</h3>
+        <span class="year"><span class="l-en">Freshman year</span><span class="l-vi">Năm nhất</span></span>
+      </div>
+      <div class="meta">
+        <div><small><span class="l-en">Result</span><span class="l-vi">Kết quả</span></small><span class="l-en">Reached the final round</span><span class="l-vi">Vào vòng chung kết</span></div>
+        <div><small><span class="l-en">My role</span><span class="l-vi">Vai trò</span></small><span class="l-en">Supporting member</span><span class="l-vi">Thành viên hỗ trợ</span></div>
+      </div>
+      <div class="proj-cols">
+        <ul class="tick">
+          <li class="l-en">EPICS5 is a competition where students build products that answer real community needs. I joined in my first year as a supporting member of team Seven Stars.</li>
+          <li class="l-vi">EPICS5 là cuộc thi để sinh viên tạo ra sản phẩm đáp ứng nhu cầu thực tế của cộng đồng. Tôi tham gia từ năm nhất, là thành viên hỗ trợ của nhóm Seven Stars.</li>
+          <li class="l-en">Our product was a smart water bottle base that reminds people to drink, reports the water level and heats the water, for about 500,000 VND. In a survey of 54 people, 57.4% said they would use it.</li>
+          <li class="l-vi">Sản phẩm là đế bình nước thông minh: nhắc uống nước, báo mực nước và đun nóng, giá khoảng 500.000 đồng. Khảo sát 54 người cho thấy 57,4% sẽ dùng.</li>
+          <li class="l-en">At the exhibition I presented to the judges one by one, which let me test our product against other teams and practise English. We did not go further, but I will not forget it.</li>
+          <li class="l-vi">Tại triển lãm, tôi giới thiệu sản phẩm đến từng giám khảo, qua đó cọ xát với các đội khác và rèn tiếng Anh. Nhóm không đi sâu hơn, nhưng đây là trải nghiệm khó quên.</li>
+        </ul>
+        <div class="figs">
+          <figure>
+            <img src="assets/epics5-demo.jpg" alt="Explaining the product to a visitor at the EPICS exhibition booth, with a laptop and a small device on the table" width="750" height="1000" loading="lazy" style="max-height:520px;object-fit:cover;object-position:50% 40%">
+            <figcaption><span class="l-en">Demonstrating the product to a visitor at the EPICS exhibition.</span><span class="l-vi">Giới thiệu sản phẩm cho khách tham quan tại triển lãm EPICS.</span></figcaption>
+          </figure>
+          <figure>
+            <img src="assets/epics5-compare.jpg" alt="Slide comparing two smart water bottles with the team's smart water bottle base" width="1000" height="548" loading="lazy">
+            <figcaption><span class="l-en">Our product against two smart bottles on the market.</span><span class="l-vi">Sản phẩm của nhóm so với hai bình nước thông minh trên thị trường.</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </article>
+
+    <article class="proj" id="cabinet">
+      <div class="proj-head">
+        <h3><span class="l-en">Electrical cabinet installation contest</span><span class="l-vi">Cuộc thi lắp đặt tủ điện</span></h3>
+        <span class="year"><span class="l-en">Freshman year</span><span class="l-vi">Năm nhất</span></span>
+      </div>
+      <div class="meta">
+        <div><small><span class="l-en">Result</span><span class="l-vi">Kết quả</span></small><span class="l-en">2nd place</span><span class="l-vi">Giải nhì</span></div>
+        <div><small><span class="l-en">Team</span><span class="l-vi">Nhóm</span></small><span class="l-en">Four students</span><span class="l-vi">Bốn sinh viên</span></div>
+      </div>
+      <div class="proj-cols">
+        <ul class="tick">
+          <li class="l-en">One of the first contests I entered at Lac Hong University. It gave me the basics of wiring and practical skills at the start of my engineering studies.</li>
+          <li class="l-vi">Một trong những cuộc thi đầu tiên tôi tham gia tại Đại học Lạc Hồng. Cuộc thi cho tôi kiến thức nền tảng về đấu dây và kỹ năng thực hành khi mới bắt đầu học kỹ thuật.</li>
+        </ul>
+        <figure>
+          <img src="assets/cabinet-team.jpg" alt="Four students beside the finished electrical cabinet" width="464" height="356" loading="lazy">
+          <figcaption><span class="l-en">The team with the finished cabinet.</span><span class="l-vi">Nhóm bên tủ điện đã hoàn thành.</span></figcaption>
+        </figure>
+      </div>
+    </article>
+
+  </div></section>
+</div>
+
+<!-- RB2026 -->
+<div class="page" id="p-rb2026">
+  <section class="banner"><div class="in"><h1>RB2026</h1>
+    <p class="sub"><span class="l-en">Robocon 2026 with team LH-FOF (Fist of Fury), in three stages.</span><span class="l-vi">Robocon 2026 cùng đội LH-FOF (Fist of Fury), chia làm ba giai đoạn.</span></p></div></section>
+  <section class="band"><div class="in">
+    <p class="stage-intro"><span class="l-en">From the first rounds in Vietnam to ABU Robocon in Hong Kong. Every stage took tireless effort, not from one person but from the whole team, each member with a role of their own.</span><span class="l-vi">Từ những vòng đầu ở Việt Nam đến ABU Robocon ở Hồng Kông, mỗi giai đoạn đều là nỗ lực không ngừng của không chỉ một cá nhân mà của cả đội, mỗi người đảm nhận một vai trò riêng.</span></p>
+
+    <article class="proj" id="rb-stage1">
+      <div class="stage-head"><span class="chip"><span class="l-en">Stage 1</span><span class="l-vi">Giai đoạn 1</span></span><h3><span class="l-en">Kick-off</span><span class="l-vi">Khởi động</span></h3></div>
+      <div class="meta">
+        <div><small><span class="l-en">Where</span><span class="l-vi">Địa điểm</span></small><span class="l-en">Lac Hong University</span><span class="l-vi">Đại học Lạc Hồng</span></div>
+        <div><small><span class="l-en">Result</span><span class="l-vi">Kết quả</span></small><span class="l-en">Champion of the university round</span><span class="l-vi">Vô địch vòng trường</span></div>
+        <div><small><span class="l-en">My role</span><span class="l-vi">Vai trò</span></small><span class="l-en">Communication code between the robot's devices</span><span class="l-vi">Code giao tiếp giữa các thiết bị trên robot</span></div>
+      </div>
+      <div class="gallery">
+        <figure>
+          <img src="assets/rb-stage1-base.jpg" alt="The robot's base seen from above, with motors, controller boards, an emergency stop button and a small display" width="1200" height="900" loading="lazy">
+          <figcaption><span class="l-en">The robot's base with its motors and controller boards.</span><span class="l-vi">Phần đế robot với động cơ và các bo điều khiển.</span></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/rb-stage1-robot.jpg" alt="The robot on the practice field, carrying a stack of bottles on a tall frame" width="1050" height="1400" loading="lazy">
+          <figcaption><span class="l-en">The robot on the practice field.</span><span class="l-vi">Robot trên sân tập.</span></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/rb-stage1-team.jpg" alt="The team in orange shirts with mentors and staff, cheering in the workshop" width="1200" height="900" loading="lazy">
+          <figcaption><span class="l-en">The team and mentors in the workshop.</span><span class="l-vi">Đội và các thầy trong xưởng.</span></figcaption>
+        </figure>
+      </div>
+      <p class="pending" style="margin-top:20px"><span class="l-en">More details for this stage are coming soon.</span><span class="l-vi">Chi tiết thêm của giai đoạn này sẽ được bổ sung.</span></p>
+    </article>
+
+    <article class="proj" id="rb-stage2">
+      <div class="stage-head"><span class="chip"><span class="l-en">Stage 2</span><span class="l-vi">Giai đoạn 2</span></span><h3><span class="l-en">Vietnam national final</span><span class="l-vi">Chung kết quốc gia</span></h3></div>
+      <div class="meta">
+        <div><small><span class="l-en">Where</span><span class="l-vi">Địa điểm</span></small><span class="l-en">Vietnam</span><span class="l-vi">Việt Nam</span></div>
+        <div><small><span class="l-en">Result</span><span class="l-vi">Kết quả</span></small><span class="l-en">Vietnam champion</span><span class="l-vi">Vô địch Việt Nam</span></div>
+        <div><small><span class="l-en">My role</span><span class="l-vi">Vai trò</span></small><span class="l-en">Communication code between the robot's devices</span><span class="l-vi">Code giao tiếp giữa các thiết bị trên robot</span></div>
+      </div>
+      <div class="gallery">
+        <figure>
+          <img src="assets/rb-stage2-toss.jpg" alt="Team members tossing a man in an orange shirt into the air on stage while celebrating, with a Vietnamese flag behind them" width="1200" height="1014" loading="lazy">
+          <figcaption><span class="l-en">The team celebrating on stage.</span><span class="l-vi">Đội ăn mừng trên sân khấu.</span></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/rb-stage2-draw.jpg" alt="A team member drawing a slip during the group draw and Q&amp;A session under the Robocon Vietnam 2026 banner" width="1200" height="800" loading="lazy">
+          <figcaption><span class="l-en">The group draw and Q&amp;A session before the final.</span><span class="l-vi">Buổi bốc thăm chia bảng và giải đáp thắc mắc.</span></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/rb-stage2-final.jpg" alt="The LH-FOF team on stage with flags, certificates and trophies after the national final" width="1200" height="800" loading="lazy">
+          <figcaption><span class="l-en">On stage after the national final.</span><span class="l-vi">Trên sân khấu sau chung kết quốc gia.</span></figcaption>
+        </figure>
+      </div>
+      <p class="pending" style="margin-top:20px"><span class="l-en">Details for this stage are coming soon.</span><span class="l-vi">Chi tiết giai đoạn này sẽ được bổ sung.</span></p>
+    </article>
+
+    <article class="proj" id="rb-stage3">
+      <div class="stage-head"><span class="chip"><span class="l-en">Stage 3</span><span class="l-vi">Giai đoạn 3</span></span><h3>ABU Robocon 2026</h3></div>
+      <div class="meta">
+        <div><small><span class="l-en">Where</span><span class="l-vi">Địa điểm</span></small><span class="l-en">Hong Kong</span><span class="l-vi">Hồng Kông</span></div>
+        <div><small><span class="l-en">Result</span><span class="l-vi">Kết quả</span></small><span class="l-en">2nd runner-up</span><span class="l-vi">Á quân thứ hai (2nd runner-up)</span></div>
+        <div><small><span class="l-en">My role</span><span class="l-vi">Vai trò</span></small><span class="l-en">Improved the communication protocol, team logistics</span><span class="l-vi">Cải tiến giao thức truyền thông, hậu cần cho đội</span></div>
+      </div>
+      <div class="gallery">
+        <figure>
+          <img src="assets/rb-stage3-sendoff.jpg" alt="The delegation in white and orange shirts posing with university leaders in front of the send-off ceremony banner" width="1200" height="800" loading="lazy">
+          <figcaption><span class="l-en">The send-off ceremony before the trip to Hong Kong.</span><span class="l-vi">Lễ xuất quân trước chuyến đi Hồng Kông.</span></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/rb-stage3-pit.jpg" alt="The main competing members and a mentor in front of the Vietnam booth and the robot at ABU Robocon 2026" width="1200" height="1155" loading="lazy">
+          <figcaption><span class="l-en">The main competing members and our mentor at the Vietnam booth.</span><span class="l-vi">Các thành viên thi đấu chính và chỉ đạo viên tại khu vực của đội Việt Nam.</span></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/rb-stage3-award.jpg" alt="Team members in orange shirts receiving certificates and a trophy on the ABU Robocon 2026 stage" width="1200" height="799" loading="lazy">
+          <figcaption><span class="l-en">Receiving the award on the ABU Robocon 2026 stage.</span><span class="l-vi">Nhận giải trên sân khấu ABU Robocon 2026.</span></figcaption>
+        </figure>
+      </div>
+      <p class="pending" style="margin-top:20px"><span class="l-en">Details for this stage are coming soon.</span><span class="l-vi">Chi tiết giai đoạn này sẽ được bổ sung.</span></p>
+    </article>
+
+  </div></section>
+</div>
+
+<!-- PUBLICATION -->
+<div class="page" id="p-publication">
+  <section class="banner"><div class="in"><h1><span class="l-en">Publication</span><span class="l-vi">Công bố khoa học</span></h1>
+    <p class="sub"><span class="l-en">One paper from the self-driving car project.</span><span class="l-vi">Một bài báo từ dự án xe tự hành.</span></p></div></section>
+  <section class="band"><div class="in">
+    <article class="card">
+      <span class="chip">2025</span>
+      <h3><span class="l-en">Image processing technology and deep learning models for developing self-driving cars</span><span class="l-vi">Ứng dụng công nghệ xử lý ảnh và mô hình học sâu phát triển xe tự lái</span></h3>
+      <p class="cite l-en">Cao The Vinh, Nguyen Thanh De, <b>Dang Nguyen Trung Nguyen</b>, Truong Duy Thanh Nhan, Tien-Loc Le. <i>Lac Hong University Journal of Science</i>, 2025, 15(1), 91–94. ISSN 2525-2186.</p>
+      <p class="cite l-vi">Cao Thế Vinh, Nguyễn Thanh Đệ, <b>Đặng Nguyễn Trung Nguyên</b>, Trương Duy Thanh Nhàn, Lê Tiến Lộc. <i>Tạp chí Khoa học Lạc Hồng</i>, 2025, 15(1), 91–94. ISSN 2525-2186.</p>
+      <div class="gallery" style="margin-top:20px">
+        <figure><img src="assets/paper-car.jpg" alt="The 1/10 scale self-driving car with camera and Jetson Nano" width="536" height="469" loading="lazy"><figcaption><span class="l-en">Figure 1 of the paper: the 1/10 scale self-driving car.</span><span class="l-vi">Hình 1 trong bài báo: xe tự hành tỉ lệ 1/10.</span></figcaption></figure>
+        <figure><img src="assets/paper-lanes.jpg" alt="Lane detection results from the car camera" width="617" height="470" loading="lazy"><figcaption><span class="l-en">Figure 15: lane detection on the car's camera, with the steering angle computed from the lane lines.</span><span class="l-vi">Hình 15: nhận diện làn đường từ camera của xe, kèm góc lái tính từ vạch làn.</span></figcaption></figure>
+        <figure><img src="assets/paper-detect.jpg" alt="Traffic sign and object detection results with YOLOv5" width="703" height="495" loading="lazy"><figcaption><span class="l-en">Figure 17: traffic sign and object detection with YOLOv5 on the test track.</span><span class="l-vi">Hình 17: nhận diện biển báo và vật thể bằng YOLOv5 trên sa bàn thử nghiệm.</span></figcaption></figure>
+      </div>
+    </article>
+  </div></section>
+</div>
+
+<!-- EXPERIENCE -->
+<div class="page" id="p-experience">
+  <section class="banner"><div class="in"><h1><span class="l-en">Experience</span><span class="l-vi">Kinh nghiệm</span></h1>
+    <p class="sub"><span class="l-en">An internship on the factory floor.</span><span class="l-vi">Một kỳ thực tập ngay tại xưởng.</span></p></div></section>
+  <section class="band"><div class="in">
+    <article class="card">
+      <div class="exp-head"><h3><span class="l-en">Intern, Jidoka (placed at CTC, a textile manufacturer)</span><span class="l-vi">Thực tập sinh, Jidoka (cử đến công ty CTC, ngành vải)</span></h3><span class="year"><span class="l-en">2 months</span><span class="l-vi">2 tháng</span></span></div>
+      <ul class="tick">
+        <li class="l-en">Interpreted between Vietnamese and English for a foreign expert while hydraulic machines were installed.</li>
+        <li class="l-vi">Phiên dịch Việt–Anh cho chuyên gia nước ngoài trong quá trình lắp đặt máy thủy lực.</li>
+        <li class="l-en">Completed the wiring from the machines to the electrical cabinets.</li>
+        <li class="l-vi">Hoàn thành đấu dây từ máy đến tủ điện.</li>
+      </ul>
+    </article>
+  </div></section>
+</div>
+
+<!-- SKILLS -->
+<div class="page" id="p-skills">
+  <section class="banner"><div class="in"><h1><span class="l-en">Skills</span><span class="l-vi">Kỹ năng</span></h1>
+    <p class="sub"><span class="l-en">What I work with.</span><span class="l-vi">Những gì tôi làm được.</span></p></div></section>
+  <section class="band"><div class="in">
+    <h2><span class="l-en">Skills</span><span class="l-vi">Kỹ năng</span></h2>
+    <div class="skills" style="margin-top:18px">
+      <div class="card"><small><span class="l-en">Programming</span><span class="l-vi">Lập trình</span></small>Python, C</div>
+      <div class="card"><small><span class="l-en">Robotics</span><span class="l-vi">Robot</span></small>ROS, Gazebo, YOLOv5</div>
+      <div class="card"><small><span class="l-en">Embedded</span><span class="l-vi">Nhúng</span></small><span class="l-en">Microcontrollers, USART and serial links, Jetson Nano, Raspberry Pi</span><span class="l-vi">Vi điều khiển, USART và serial, Jetson Nano, Raspberry Pi</span></div>
+      <div class="card"><small><span class="l-en">Industrial</span><span class="l-vi">Công nghiệp</span></small><span class="l-en">PLC, control cabinet wiring</span><span class="l-vi">PLC, đấu dây tủ điện</span></div>
+      <div class="card"><small>CAD</small>SolidWorks</div>
+      <div class="card"><small><span class="l-en">Languages</span><span class="l-vi">Ngôn ngữ</span></small><span class="l-en">Vietnamese (native), English (IELTS 6.0 overall)</span><span class="l-vi">Tiếng Việt (bản ngữ), tiếng Anh (IELTS 6.0 overall)</span></div>
+    </div>
+  </div></section>
+</div>
+
+<!-- CERTIFICATES -->
+<div class="page" id="p-certificates">
+  <section class="banner"><div class="in"><h1><span class="l-en">Certificates and awards</span><span class="l-vi">Bằng cấp và khen thưởng</span></h1>
+    <p class="sub"><span class="l-en">My degree, certificates and awards, with the documents.</span><span class="l-vi">Bằng cấp, chứng chỉ và giải thưởng, kèm giấy tờ chứng nhận.</span></p></div></section>
+  <section class="band"><div class="in">
+    <h2><span class="l-en">Certificates and awards</span><span class="l-vi">Chứng chỉ và giải thưởng</span></h2>
+    <div style="margin-top:14px;max-width:760px">
+      <div class="dated"><time><span class="l-en">Oct 2026</span><span class="l-vi">10/2026</span></time><span class="l-en">IELTS Academic, overall 6.0 (B2): Listening 6.0, Reading 6.0, Writing 5.5, Speaking 5.5. Test date 1 Oct 2026.</span><span class="l-vi">IELTS Academic, điểm chung 6.0 (B2): Nghe 6.0, Đọc 6.0, Viết 5.5, Nói 5.5. Ngày thi 01/10/2026.</span></div>
+      <div class="dated"><time><span class="l-en">Jul 2026</span><span class="l-vi">07/2026</span></time><span class="l-en">Engineer's degree, Lac Hong University: Very Good, GPA 8.17/10. The program is AUN-QA accredited.</span><span class="l-vi">Bằng Kỹ sư, Đại học Lạc Hồng: loại Giỏi, GPA 8,17/10. Chương trình đạt chuẩn AUN-QA.</span></div>
+      <div class="dated"><time><span class="l-en">Year 4</span><span class="l-vi">Năm 4</span></time><span class="l-en">SOLIDWORKS Design Associate (CSWA), awarded by Dassault Systèmes on 5 May 2026.</span><span class="l-vi">SOLIDWORKS Design Associate (CSWA) do Dassault Systèmes cấp ngày 05/05/2026.</span></div>
+      <div class="dated"><time><span class="l-en">Sep 2025</span><span class="l-vi">09/2025</span></time><span class="l-en">Lac Hong University course on start-up skills, 3S/5S, manufacturing safety, and e-portfolio and interview preparation (4 weeks).</span><span class="l-vi">Khóa học tại Đại học Lạc Hồng về kỹ năng khởi nghiệp, 3S/5S, an toàn sản xuất, viết CV điện tử và trả lời phỏng vấn (4 tuần).</span></div>
+      <div class="dated"><time><span class="l-en">Year 4</span><span class="l-vi">Năm 4</span></time><span class="l-en">Certificate of merit from the Chairman of Dong Nai City People's Committee to team LH-FOF, Lac Hong University: first prize at the Vietnam Robot Creation Contest 2026.</span><span class="l-vi">Bằng khen của Chủ tịch UBND thành phố Đồng Nai tặng đội LH-FOF, Trường Đại học Lạc Hồng: đạt giải Nhất Cuộc thi sáng tạo Robot Việt Nam năm 2026.</span></div>
+      <div class="dated"><time><span class="l-en">Aug 2026</span><span class="l-vi">08/2026</span></time><span class="l-en">2nd runner-up at the ABU Asia-Pacific Robot Contest 2026, Hong Kong, awarded to Lac Hong University by the Asia-Pacific Broadcasting Union.</span><span class="l-vi">Á quân thứ hai (2nd runner-up) tại ABU Robocon 2026, Hồng Kông, do Liên hiệp Phát thanh Truyền hình Châu Á - Thái Bình Dương trao cho Đại học Lạc Hồng.</span></div>
+      <div class="dated"><time><span class="l-en">Year 4</span><span class="l-vi">Năm 4</span></time><span class="l-en">Vietnam Robocon champion, ABU Robocon 2nd runner-up (team LH-FOF)</span><span class="l-vi">Vô địch Robocon Việt Nam, á quân thứ hai (2nd runner-up) ABU Robocon (đội LH-FOF)</span></div>
+      <div class="dated"><time><span class="l-en">Year 3</span><span class="l-vi">Năm 3</span></time><span class="l-en">Bosch Future Mobility Challenge, top 72 teams worldwide</span><span class="l-vi">Bosch Future Mobility Challenge, top 72 đội trên thế giới</span></div>
+      <div class="dated"><time><span class="l-en">Nov 2024</span><span class="l-vi">11/2024</span></time><span class="l-en">Completed the STEM-Focused EnglishWorks! course at Lac Hong University (May to Nov 2024), with a certificate of encouragement for a group STEM product video. Organized with the U.S. Embassy Regional English Language Office and SEAMEO RETRAC.</span><span class="l-vi">Hoàn thành khóa STEM-Focused EnglishWorks! tại Đại học Lạc Hồng (05 đến 11/2024), kèm giấy khen cho video giới thiệu sản phẩm STEM của nhóm. Do Văn phòng Ngôn ngữ Anh Khu vực của Đại sứ quán Hoa Kỳ và SEAMEO RETRAC phối hợp tổ chức.</span></div>
+      <div class="dated"><time><span class="l-en">May 2024</span><span class="l-vi">05/2024</span></time><span class="l-en">EnglishWorks scholarship, awarded by the Rector of Lac Hong University.</span><span class="l-vi">Học bổng EnglishWorks do Hiệu trưởng Đại học Lạc Hồng trao.</span></div>
+      <div class="dated"><time><span class="l-en">Year 2</span><span class="l-vi">Năm 2</span></time><span class="l-en">EPICS 6 (LHU Team 2): one of the six best products. Both EPICS 5 and EPICS 6 reached the final round.</span><span class="l-vi">EPICS 6 (LHU Team 2): một trong sáu sản phẩm tốt nhất. Cả EPICS 5 và EPICS 6 đều vào vòng chung kết.</span></div>
+      <div class="dated"><time><span class="l-en">2023 to 24</span><span class="l-vi">2023 đến 24</span></time><span class="l-en">Certificate of achievement for the ASU and Dow Vietnam STEM Program, Engineering Projects in Community Service (EPICS), Ho Chi Minh City, Oct 2023 to Jan 2024.</span><span class="l-vi">Giấy chứng nhận thành tích chương trình STEM của ASU và Dow Vietnam, Engineering Projects in Community Service (EPICS), TP. Hồ Chí Minh, 10/2023 đến 01/2024.</span></div>
+      <div class="dated"><time><span class="l-en">Year 1</span><span class="l-vi">Năm 1</span></time><span class="l-en">2nd place, electrical cabinet installation contest (certificate dated May 2023)</span><span class="l-vi">Giải nhì cuộc thi lắp đặt tủ điện (giấy chứng nhận ngày 05/2023)</span></div>
+    </div>
+  </div></section>
+  <section class="band alt"><div class="in">
+    <h2><span class="l-en">Documents</span><span class="l-vi">Giấy tờ</span></h2>
+    <div class="gallery" style="margin-top:18px">
+      <figure><img src="assets/cert-ielts.jpg" alt="IELTS Academic Test Report Form, overall 6.0, with date of birth and candidate ID hidden" width="775" height="1100" loading="lazy"><figcaption><span class="l-en">IELTS Academic Test Report Form, overall 6.0 (B2), 1 Oct 2026. Date of birth and candidate ID hidden.</span><span class="l-vi">Phiếu điểm IELTS Academic, điểm chung 6.0 (B2), 01/10/2026. Đã che ngày sinh và mã thí sinh.</span></figcaption></figure>
+      <figure><img src="assets/cert-abu-2026.jpg" alt="ABU Robocon 2026 plaque: 2nd runner-up, awarded to Lac Hong University" width="660" height="550" loading="lazy"><figcaption><span class="l-en">ABU Asia-Pacific Robot Contest 2026, 2nd runner-up plaque, 23 Aug 2026.</span><span class="l-vi">Kỷ niệm chương ABU Robocon 2026, hạng 2nd runner-up, 23/08/2026.</span></figcaption></figure>
+      <figure><img src="assets/cert-merit-2026.jpg" alt="Certificate of merit from the Chairman of Dong Nai City People's Committee to team LH-FOF" width="1100" height="778" loading="lazy"><figcaption><span class="l-en">Certificate of merit to team LH-FOF, first prize at the Vietnam Robot Creation Contest 2026.</span><span class="l-vi">Bằng khen tặng đội LH-FOF, giải Nhất Cuộc thi sáng tạo Robot Việt Nam 2026.</span></figcaption></figure>
+      <figure><img src="assets/cert-cswa.jpg" alt="SOLIDWORKS Design Associate certificate" width="1100" height="777" loading="lazy"><figcaption><span class="l-en">SOLIDWORKS Design Associate (CSWA), Dassault Systèmes, 5 May 2026.</span><span class="l-vi">SOLIDWORKS Design Associate (CSWA), Dassault Systèmes, 05/05/2026.</span></figcaption></figure>
+      <figure><img src="assets/cert-course-2025.jpg" alt="Lac Hong University course certificate" width="1100" height="1586" loading="lazy"><figcaption><span class="l-en">Lac Hong University course: start-up skills, 3S/5S, manufacturing safety, e-portfolio and interview skills, 5 Sep 2025.</span><span class="l-vi">Khóa học Đại học Lạc Hồng: khởi nghiệp, 3S/5S, an toàn sản xuất, CV điện tử và phỏng vấn, 05/09/2025.</span></figcaption></figure>
+      <figure><img src="assets/cert-completion.jpg" alt="STEM-Focused EnglishWorks certificate of completion" width="1100" height="764" loading="lazy"><figcaption><span class="l-en">STEM-Focused EnglishWorks! certificate of completion, 10 Nov 2024.</span><span class="l-vi">Giấy chứng nhận hoàn thành khóa STEM-Focused EnglishWorks!, 10/11/2024.</span></figcaption></figure>
+      <figure><img src="assets/cert-encouragement.jpg" alt="Certificate of encouragement for a STEM product video" width="1100" height="788" loading="lazy"><figcaption><span class="l-en">Certificate of encouragement for a group STEM product video, EnglishWorks, 2024.</span><span class="l-vi">Giấy khen cho video giới thiệu sản phẩm STEM của nhóm, EnglishWorks, 2024.</span></figcaption></figure>
+      <figure><img src="assets/cert-scholarship.jpg" alt="EnglishWorks scholarship certificate" width="1100" height="777" loading="lazy"><figcaption><span class="l-en">EnglishWorks scholarship, 24 May 2024.</span><span class="l-vi">Học bổng EnglishWorks, 24/05/2024.</span></figcaption></figure>
+      <figure><img src="assets/cert-epics.jpg" alt="ASU and Dow Vietnam EPICS certificate of achievement" width="1100" height="770" loading="lazy"><figcaption><span class="l-en">Certificate of achievement, ASU and Dow Vietnam STEM Program (EPICS), Oct 2023 to Jan 2024.</span><span class="l-vi">Giấy chứng nhận thành tích, chương trình STEM của ASU và Dow Vietnam (EPICS), 10/2023 đến 01/2024.</span></figcaption></figure>
+      <figure><img src="assets/cert-cabinet.jpg" alt="Electrical cabinet contest 2023 certificate" width="1100" height="770" loading="lazy"><figcaption><span class="l-en">Certificate of participation, electrical cabinet contest, 19 May 2023.</span><span class="l-vi">Giấy chứng nhận tham gia cuộc thi lắp tủ điện, 19/05/2023.</span></figcaption></figure>
+    </div>
+  </div></section>
+</div>
+
+</main>
+
+<footer id="contact">
+  <div class="in foot-grid">
+    <div class="fcol">
+      <h2><span class="l-en">Contact</span><span class="l-vi">Liên hệ</span></h2>
+      <p class="fnote"><span class="l-en">Write to me about study, research or engineering work.</span><span class="l-vi">Hãy liên hệ với tôi về học tập, nghiên cứu hoặc công việc kỹ thuật.</span></p>
+    </div>
+    <div class="fcol"><small>Email</small><span class="v" id="c-mail">dangnguyentrungnguyen49@gmail.com</span><button class="copy" type="button" data-copy="c-mail"><span class="l-en">Copy email</span><span class="l-vi">Sao chép email</span></button></div>
+    <div class="fcol"><small><span class="l-en">Phone</span><span class="l-vi">Điện thoại</span></small><span class="v" id="c-tel">+84 974 534 726</span><button class="copy" type="button" data-copy="c-tel"><span class="l-en">Copy number</span><span class="l-vi">Sao chép số</span></button></div>
+    <div class="fcol"><small><span class="l-en">Location</span><span class="l-vi">Nơi ở</span></small><span class="v"><span class="l-en">Dong Nai, Vietnam</span><span class="l-vi">Đồng Nai, Việt Nam</span></span>
+      <span class="flinks"><a href="cv/CV_DangNguyenTrungNguyen_EN.pdf" target="_blank" rel="noopener"><span class="l-en">CV (English)</span><span class="l-vi">CV tiếng Anh</span></a> <a href="cv/CV_DangNguyenTrungNguyen_VI.pdf" target="_blank" rel="noopener"><span class="l-en">CV (Vietnamese)</span><span class="l-vi">CV tiếng Việt</span></a></span></div>
+  </div>
+  <div class="in foot-base"><span>Dang Nguyen Trung Nguyen</span><span><span class="l-en">Updated October 2026</span><span class="l-vi">Cập nhật tháng 10/2026</span></span></div>
+</footer>
+
+<script src="js/lang.js"></script>
+<script src="js/router.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>

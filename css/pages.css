@@ -1,0 +1,40 @@
+/* Page specific: project pages, diagram, RB2026 stages, galleries */
+/* project pages */
+.proj{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:28px}
+.proj+.proj{margin-top:28px}
+@media (max-width:600px){.proj{padding:20px 16px}}
+.proj-head{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
+.proj-head h3{font-size:1.5rem;line-height:1.25}
+.year{color:var(--muted);font-variant-numeric:tabular-nums}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px 24px;margin:18px 0 22px}
+.meta small{display:block;font-size:.8rem;color:var(--muted);font-weight:500}
+.proj-cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:22px 32px;align-items:start}
+@media (max-width:760px){.proj-cols{grid-template-columns:minmax(0,1fr)}}
+ul.tick{margin:0;padding:0;list-style:none;max-width:64ch}
+ul.tick li{position:relative;padding-left:22px;margin:0 0 10px}
+ul.tick li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--blue)}
+figure{margin:0}
+figure img{display:block;width:100%;max-width:100%;height:auto;border-radius:8px;border:1px solid var(--line)}
+figcaption{margin-top:6px;font-size:.85rem;color:var(--muted)}
+.diagram{margin-top:26px}
+.diagram h4{font-size:1.1rem;font-weight:500;margin:0 0 10px}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+.scroll svg{display:block;min-width:700px;width:100%;height:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+svg text{font-family:var(--font)}
+.d-box{fill:var(--card);stroke:var(--line);stroke-width:1.5}
+.d-core{fill:var(--chip);stroke:var(--blue);stroke-width:2}
+.d-t{fill:var(--ink);font-size:14px;font-weight:500}
+.d-s{fill:var(--muted);font-size:11.5px}
+.d-line{fill:none;stroke:var(--blue);stroke-width:1.8}
+.d-tip{fill:var(--blue)}
+.d-lab{fill:var(--blue);font-size:11.5px;font-weight:500}
+
+.figs{display:flex;flex-direction:column;gap:16px;min-width:0}
+.stage-intro{margin:0 0 26px;max-width:64ch;font-size:1.08rem}
+.stage-head{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.stage-head h3{font-size:1.5rem;line-height:1.25}
+.gallery{columns:3 240px;column-gap:16px}
+.gallery figure{break-inside:avoid;margin:0 0 16px}
+.pending{margin:0;padding:18px 20px;border:1px dashed var(--line);border-radius:8px;color:var(--muted)}

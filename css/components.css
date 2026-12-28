@@ -1,0 +1,29 @@
+/* Components: cards, chips, facts, skills, dated list, contact blocks */
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:22px 22px 20px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.card h3{font-size:1.2rem;font-weight:500;line-height:1.3}
+.card p{margin:0;color:var(--muted)}
+.card .more{margin-top:auto;padding-top:10px;font-weight:500;text-decoration:none}
+.card .more:hover{text-decoration:underline}
+.chip{display:inline-block;align-self:flex-start;background:var(--chip);color:var(--chip-ink);font-size:.8rem;font-weight:500;padding:3px 12px;border-radius:12px}
+.facts{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 20px}
+.facts div{padding:12px 0;border-top:1px solid var(--line)}
+.facts div:first-child{border-top:0}
+.facts small{display:block;font-size:.8rem;color:var(--muted);font-weight:500}
+.facts span{display:block}
+
+/* publication, experience, skills, contact */
+.cite{margin:0;max-width:66ch;font-size:1.05rem}
+.cite .t{font-weight:500}
+.exp-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}
+.exp-head h3{font-size:1.25rem;font-weight:500}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.skills .card small{font-size:.8rem;font-weight:500;color:var(--blue)}
+.dated{display:grid;grid-template-columns:72px minmax(0,1fr);gap:0 16px;padding:12px 0;border-top:1px solid var(--line)}
+.dated time{color:var(--muted);font-variant-numeric:tabular-nums}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px}
+.contact .v{font-size:1.1rem;font-weight:500;overflow-wrap:anywhere}
+.copy{font:inherit;font-weight:500;font-size:.88rem;align-self:flex-start;margin-top:6px;padding:6px 18px;background:transparent;color:var(--blue);border:1px solid var(--line);border-radius:18px;cursor:pointer}
+.copy:hover{background:var(--chip)}
+
