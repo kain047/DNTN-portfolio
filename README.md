@@ -23,15 +23,15 @@ Python · C · PLC · ROS · Vi điều khiển · SolidWorks · Lập trình we
 | Tên | Thời gian | Bản scan |
 |---|---|---|
 | Bằng Kỹ sư Công nghệ kỹ thuật Điều khiển và Tự động hoá (loại Giỏi, chuẩn AUN-QA) | 07/2026 | |
-| IELTS Academic 6.0 | 10/2026 | [Xem](certificates/cert-ielts.jpg) |
-| SOLIDWORKS CSWA | 05/2026 | [Xem](certificates/cert-cswa.jpg) |
-| ABU Robocon 2026, 2nd runner-up (trao cho Đại học Lạc Hồng) | 08/2026 | [Xem](certificates/cert-abu-2026.jpg) |
-| Bằng khen đội LH-FOF, giải Nhất Robocon Việt Nam | 2026 | [Xem](certificates/cert-merit-2026.jpg) |
-| Khoá kỹ năng khởi nghiệp, 3S/5S, an toàn sản xuất | 09/2025 | [Xem](certificates/cert-course-2025.jpg) |
-| STEM-Focused EnglishWorks! | 11/2024 | [Hoàn thành](certificates/cert-completion.jpg) · [Giấy khen](certificates/cert-encouragement.jpg) |
-| Học bổng EnglishWorks | 05/2024 | [Xem](certificates/cert-scholarship.jpg) |
-| EPICS (ASU và Dow Vietnam) | 01/2024 | [Xem](certificates/cert-epics.jpg) |
-| Cuộc thi lắp đặt tủ điện (giấy chứng nhận tham gia) | 05/2023 | [Xem](certificates/cert-cabinet.jpg) |
+| IELTS Academic 6.0 | 10/2026 | [Xem](assets/cert-ielts.jpg) |
+| SOLIDWORKS CSWA | 05/2026 | [Xem](assets/cert-cswa.jpg) |
+| ABU Robocon 2026, 2nd runner-up (trao cho Đại học Lạc Hồng) | 08/2026 | [Xem](assets/cert-abu-2026.jpg) |
+| Bằng khen đội LH-FOF, giải Nhất Robocon Việt Nam | 2026 | [Xem](assets/cert-merit-2026.jpg) |
+| Khoá kỹ năng khởi nghiệp, 3S/5S, an toàn sản xuất | 09/2025 | [Xem](assets/cert-course-2025.jpg) |
+| STEM-Focused EnglishWorks! | 11/2024 | [Hoàn thành](assets/cert-completion.jpg) · [Giấy khen](assets/cert-encouragement.jpg) |
+| Học bổng EnglishWorks | 05/2024 | [Xem](assets/cert-scholarship.jpg) |
+| EPICS (ASU và Dow Vietnam) | 01/2024 | [Xem](assets/cert-epics.jpg) |
+| Cuộc thi lắp đặt tủ điện (giấy chứng nhận tham gia) | 05/2023 | [Xem](assets/cert-cabinet.jpg) |
 
 ## Liên hệ
 dangnguyentrungnguyen49@gmail.com
@@ -61,15 +61,15 @@ Python · C · PLC · ROS · Microcontrollers · SolidWorks · Web development
 | Name | Date | Scan |
 |---|---|---|
 | Engineer's degree, Automation and Control Engineering Technology (Very Good, AUN-QA) | Jul 2026 | |
-| IELTS Academic 6.0 | Oct 2026 | [View](certificates/cert-ielts.jpg) |
-| SOLIDWORKS CSWA | May 2026 | [View](certificates/cert-cswa.jpg) |
-| ABU Robocon 2026, 2nd runner-up (awarded to Lac Hong University) | Aug 2026 | [View](certificates/cert-abu-2026.jpg) |
-| Certificate of merit to team LH-FOF, first prize at Vietnam Robocon | 2026 | [View](certificates/cert-merit-2026.jpg) |
-| Start-up skills, 3S/5S and manufacturing safety course | Sep 2025 | [View](certificates/cert-course-2025.jpg) |
-| STEM-Focused EnglishWorks! | Nov 2024 | [Completion](certificates/cert-completion.jpg) · [Encouragement](certificates/cert-encouragement.jpg) |
-| EnglishWorks scholarship | May 2024 | [View](certificates/cert-scholarship.jpg) |
-| EPICS (ASU and Dow Vietnam) | Jan 2024 | [View](certificates/cert-epics.jpg) |
-| Electrical cabinet contest (certificate of participation) | May 2023 | [View](certificates/cert-cabinet.jpg) |
+| IELTS Academic 6.0 | Oct 2026 | [View](assets/cert-ielts.jpg) |
+| SOLIDWORKS CSWA | May 2026 | [View](assets/cert-cswa.jpg) |
+| ABU Robocon 2026, 2nd runner-up (awarded to Lac Hong University) | Aug 2026 | [View](assets/cert-abu-2026.jpg) |
+| Certificate of merit to team LH-FOF, first prize at Vietnam Robocon | 2026 | [View](assets/cert-merit-2026.jpg) |
+| Start-up skills, 3S/5S and manufacturing safety course | Sep 2025 | [View](assets/cert-course-2025.jpg) |
+| STEM-Focused EnglishWorks! | Nov 2024 | [Completion](assets/cert-completion.jpg) · [Encouragement](assets/cert-encouragement.jpg) |
+| EnglishWorks scholarship | May 2024 | [View](assets/cert-scholarship.jpg) |
+| EPICS (ASU and Dow Vietnam) | Jan 2024 | [View](assets/cert-epics.jpg) |
+| Electrical cabinet contest (certificate of participation) | May 2023 | [View](assets/cert-cabinet.jpg) |
 
 ## Contact
 dangnguyentrungnguyen49@gmail.com
@@ -81,23 +81,23 @@ dangnguyentrungnguyen49@gmail.com
 
 <table>
 <tr>
-<td align="center" width="50%"><a href="certificates/cert-ielts.jpg"><img src="certificates/cert-ielts.jpg" width="380" alt="IELTS Academic 6.0"></a><br>IELTS Academic 6.0</td>
-<td align="center" width="50%"><a href="certificates/cert-cswa.jpg"><img src="certificates/cert-cswa.jpg" width="380" alt="SOLIDWORKS CSWA"></a><br>SOLIDWORKS CSWA</td>
+<td align="center" width="50%"><a href="assets/cert-ielts.jpg"><img src="assets/cert-ielts.jpg" width="380" alt="IELTS Academic 6.0"></a><br>IELTS Academic 6.0</td>
+<td align="center" width="50%"><a href="assets/cert-cswa.jpg"><img src="assets/cert-cswa.jpg" width="380" alt="SOLIDWORKS CSWA"></a><br>SOLIDWORKS CSWA</td>
 </tr>
 <tr>
-<td align="center" width="50%"><a href="certificates/cert-abu-2026.jpg"><img src="certificates/cert-abu-2026.jpg" width="380" alt="ABU Robocon 2026"></a><br>ABU Robocon 2026</td>
-<td align="center" width="50%"><a href="certificates/cert-merit-2026.jpg"><img src="certificates/cert-merit-2026.jpg" width="380" alt="Bằng khen · Certificate of merit"></a><br>Bằng khen · Certificate of merit</td>
+<td align="center" width="50%"><a href="assets/cert-abu-2026.jpg"><img src="assets/cert-abu-2026.jpg" width="380" alt="ABU Robocon 2026"></a><br>ABU Robocon 2026</td>
+<td align="center" width="50%"><a href="assets/cert-merit-2026.jpg"><img src="assets/cert-merit-2026.jpg" width="380" alt="Bằng khen · Certificate of merit"></a><br>Bằng khen · Certificate of merit</td>
 </tr>
 <tr>
-<td align="center" width="50%"><a href="certificates/cert-course-2025.jpg"><img src="certificates/cert-course-2025.jpg" width="380" alt="Khoá kỹ năng · Skills course"></a><br>Khoá kỹ năng · Skills course</td>
-<td align="center" width="50%"><a href="certificates/cert-completion.jpg"><img src="certificates/cert-completion.jpg" width="380" alt="EnglishWorks!"></a><br>EnglishWorks!</td>
+<td align="center" width="50%"><a href="assets/cert-course-2025.jpg"><img src="assets/cert-course-2025.jpg" width="380" alt="Khoá kỹ năng · Skills course"></a><br>Khoá kỹ năng · Skills course</td>
+<td align="center" width="50%"><a href="assets/cert-completion.jpg"><img src="assets/cert-completion.jpg" width="380" alt="EnglishWorks!"></a><br>EnglishWorks!</td>
 </tr>
 <tr>
-<td align="center" width="50%"><a href="certificates/cert-encouragement.jpg"><img src="certificates/cert-encouragement.jpg" width="380" alt="Giấy khen · Encouragement"></a><br>Giấy khen · Encouragement</td>
-<td align="center" width="50%"><a href="certificates/cert-scholarship.jpg"><img src="certificates/cert-scholarship.jpg" width="380" alt="Học bổng · Scholarship"></a><br>Học bổng · Scholarship</td>
+<td align="center" width="50%"><a href="assets/cert-encouragement.jpg"><img src="assets/cert-encouragement.jpg" width="380" alt="Giấy khen · Encouragement"></a><br>Giấy khen · Encouragement</td>
+<td align="center" width="50%"><a href="assets/cert-scholarship.jpg"><img src="assets/cert-scholarship.jpg" width="380" alt="Học bổng · Scholarship"></a><br>Học bổng · Scholarship</td>
 </tr>
 <tr>
-<td align="center" width="50%"><a href="certificates/cert-epics.jpg"><img src="certificates/cert-epics.jpg" width="380" alt="EPICS"></a><br>EPICS</td>
-<td align="center" width="50%"><a href="certificates/cert-cabinet.jpg"><img src="certificates/cert-cabinet.jpg" width="380" alt="Lắp tủ điện · Cabinet contest"></a><br>Lắp tủ điện · Cabinet contest</td>
+<td align="center" width="50%"><a href="assets/cert-epics.jpg"><img src="assets/cert-epics.jpg" width="380" alt="EPICS"></a><br>EPICS</td>
+<td align="center" width="50%"><a href="assets/cert-cabinet.jpg"><img src="assets/cert-cabinet.jpg" width="380" alt="Lắp tủ điện · Cabinet contest"></a><br>Lắp tủ điện · Cabinet contest</td>
 </tr>
 </table>
