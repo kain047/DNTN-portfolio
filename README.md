@@ -58,8 +58,8 @@ dangnguyentrungnguyen49@gmail.com
 
 <table>
 <tr>
-<td align="center" width="50%"><a href="assets/B%E1%BA%B1ng%20K%E1%BB%B9%20s%C6%B0%20%C2%B7%20Engineer%27s%20degree.jpg"><img src="assets/B%E1%BA%B1ng%20K%E1%BB%B9%20s%C6%B0%20%C2%B7%20Engineer%27s%20degree.jpg" width="380" alt="Bằng Kỹ sư · Engineer's degree"></a><br>Bằng Kỹ sư · Engineer's degree<br>07/2026</td>
-<td align="center" width="50%"><a href="assets/Trung%20c%E1%BA%A5p%20%C4%90i%E1%BB%87n%20c%C3%B4ng%20nghi%E1%BB%87p%20%C2%B7%20Industrial%20Electrics%20diploma.jpg"><img src="assets/Trung%20c%E1%BA%A5p%20%C4%90i%E1%BB%87n%20c%C3%B4ng%20nghi%E1%BB%87p%20%C2%B7%20Industrial%20Electrics%20diploma.jpg" width="380" alt="Trung cấp Điện công nghiệp · Industrial Electrics diploma"></a><br>Trung cấp Điện công nghiệp · Industrial Electrics diploma<br>10/2022</td>
+<td align="center" width="50%"><a href="assets/Engineer%27s%20degree.jpg"><img src="assets/Engineer%27s%20degree.jpg" width="380" alt="Bằng Kỹ sư · Engineer's degree"></a><br>Bằng Kỹ sư · Engineer's degree<br>07/2026</td>
+<td align="center" width="50%"><a href="assets/Industrial%20Electrics%20diploma.jpg"><img src="assets/Industrial%20Electrics%20diploma.jpg" width="380" alt="Trung cấp Điện công nghiệp · Industrial Electrics diploma"></a><br>Trung cấp Điện công nghiệp · Industrial Electrics diploma<br>10/2022</td>
 </tr>
 <tr>
 <td align="center" width="50%"><a href="assets/cert-ielts.jpg"><img src="assets/cert-ielts.jpg" width="380" alt="IELTS Academic 6.0"></a><br>IELTS Academic 6.0<br>10/2026</td>
